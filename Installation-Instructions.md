@@ -1,8 +1,8 @@
 Autoconfig application can be installed on three major platforms:
 
-* [MacOS](#MacOS)
-* Linux
-* Windows
+* [MacOS](#macos)
+* [Linux](#linux)
+* [Windows](#windows)
 
 # MacOS
 
