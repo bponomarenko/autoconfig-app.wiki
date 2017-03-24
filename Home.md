@@ -1,4 +1,4 @@
 Welcome to the autoconfig-app wiki!
 
-* [FAQ](../FAQ)
+* [FAQ](FAQ)
 * [Installation Instructions](Installation-Instructions)
